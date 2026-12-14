@@ -4,9 +4,11 @@ SITE="production"
 echo "GENERATE: $SITE"
 
 # Generate certin content
+# Use: `--include-unpublished` includes: Published + draft + review + archived
 ./clz-md2hugo build \
    -i examples/${SITE} \
    -o examples/generated/content.json
+
 #   -o examples/generated/content.json \
 #   --include-unpublished
 
@@ -16,6 +18,7 @@ echo "GENERATE: $SITE"
   --input examples/${SITE} \
   --catalogue examples/generated/catalogue.json \
   --payload-dir examples/generated/private/payloads
+
 #  --payload-dir examples/generated/private/payloads \
 #  --include-unpublished
 

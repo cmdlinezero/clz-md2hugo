@@ -13,11 +13,11 @@ layout {
 
     tab name="Go Dev" {
         pane name="Dev" size="80%" focus=true {
-            command "zsh"
+            command "bash"
         }
 
         pane name="Build" size="20%" {
-            command "zsh"
+            command "bash"
         }
     }
 }
